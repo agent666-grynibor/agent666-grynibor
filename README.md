@@ -15,6 +15,8 @@ The repository keeps private keys and passphrases outside the working tree.
 
 The repository uses a dedicated account and protected local key material.
 
+The repository uses a protected local-only secret boundary.
+
 ## Verification
 
 Run:
